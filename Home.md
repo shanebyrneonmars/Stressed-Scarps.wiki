@@ -1,0 +1,3 @@
+Welcome to the Stressed-Scarps wiki!
+
+Sounds like I can put plots and stuff here...
